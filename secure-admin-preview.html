@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LA ZIZA — Aperçu du tableau de bord (maquette)</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  body{background:var(--noir);}
+  .admin-shell{display:grid; grid-template-columns:250px 1fr; min-height:100vh;}
+  .admin-side{background:var(--noir-2); border-right:1px solid var(--ligne); padding:24px 18px; display:flex; flex-direction:column; gap:6px;}
+  .admin-side a{display:flex; align-items:center; gap:10px; padding:11px 12px; border-radius:10px; color:var(--creme-muted); font-size:.88rem; font-weight:600;}
+  .admin-side a.active, .admin-side a:hover{background:var(--noir-3); color:var(--creme);}
+  .admin-main{padding:30px clamp(18px,3vw,40px);}
+  .admin-top{display:flex; justify-content:space-between; align-items:center; margin-bottom:28px; flex-wrap:wrap; gap:14px;}
+  .kpi-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-bottom:30px;}
+  @media(max-width:900px){.kpi-grid{grid-template-columns:1fr 1fr;} .admin-shell{grid-template-columns:1fr;} .admin-side{display:none;}}
+  .kpi{background:var(--noir-2); border:1px solid var(--ligne); border-radius:var(--radius-m); padding:20px;}
+  .kpi span{font-size:.72rem; color:var(--creme-muted); text-transform:uppercase; letter-spacing:.06em;}
+  .kpi b{display:block; font-family:var(--font-display); font-size:1.7rem; margin-top:6px;}
+  .kpi em{font-style:normal; font-size:.72rem; color:var(--succes); font-family:var(--font-mono);}
+  .panel{background:var(--noir-2); border:1px solid var(--ligne); border-radius:var(--radius-m); padding:24px; margin-bottom:24px;}
+  table{width:100%; border-collapse:collapse; font-size:.85rem;}
+  th{text-align:left; color:var(--creme-muted); font-weight:600; padding:10px 12px; border-bottom:1px solid var(--ligne); font-size:.72rem; text-transform:uppercase; letter-spacing:.04em;}
+  td{padding:12px; border-bottom:1px solid var(--ligne);}
+  .status{padding:4px 10px; border-radius:999px; font-size:.68rem; font-family:var(--font-mono); text-transform:uppercase;}
+  .status.new{background:rgba(255,199,44,.15); color:var(--jaune);}
+  .status.prep{background:rgba(232,90,43,.15); color:#ff8a5c;}
+  .status.done{background:rgba(76,175,107,.15); color:#7be09c;}
+</style>
+</head>
+<body>
+<div class="demo-banner">⚠️ Aperçu visuel uniquement — aucune authentification ni base de données réelle ici. Voir README.md pour l'implémentation back-end sécurisée requise avant mise en production.</div>
+
+<div class="admin-shell">
+  <aside class="admin-side">
+    <div style="display:flex; align-items:center; gap:10px; padding:6px 12px 22px;">
+      <img src="assets/logo-web.jpg" style="width:36px;height:36px;border-radius:50%;" alt="LA ZIZA">
+      <b style="font-family:var(--font-display);">LA ZIZA <span style="display:block; font-size:.62rem; color:var(--creme-muted); font-family:var(--font-mono);">BACK-OFFICE</span></b>
+    </div>
+    <a class="active" href="#"><i class="fa-solid fa-chart-line"></i> Tableau de bord</a>
+    <a href="#"><i class="fa-solid fa-receipt"></i> Commandes</a>
+    <a href="#"><i class="fa-solid fa-utensils"></i> Menu &amp; produits</a>
+    <a href="#"><i class="fa-solid fa-calendar-check"></i> Réservations</a>
+    <a href="#"><i class="fa-solid fa-champagne-glasses"></i> Événements</a>
+    <a href="#"><i class="fa-solid fa-tags"></i> Promotions</a>
+    <a href="#"><i class="fa-solid fa-images"></i> Médias</a>
+    <a href="#"><i class="fa-solid fa-users"></i> Clients</a>
+    <a href="#"><i class="fa-solid fa-star"></i> Avis</a>
+    <a href="#"><i class="fa-solid fa-gear"></i> Paramètres</a>
+    <a href="#" style="margin-top:auto; color:var(--danger);"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</a>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <div>
+        <h2 style="font-family:var(--font-display); font-size:1.6rem;">Tableau de bord</h2>
+        <p style="color:var(--creme-muted); font-size:.86rem;">Vue d'ensemble de l'activité LA ZIZA — données d'exemple.</p>
+      </div>
+      <button class="btn btn-primary btn-sm"><i class="fa-solid fa-plus"></i> Nouveau plat</button>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi"><span>Commandes (jour)</span><b>38</b><em>▲ 12% vs hier</em></div>
+      <div class="kpi"><span>Chiffre d'affaires (jour)</span><b>412 500 F</b><em>▲ 8%</em></div>
+      <div class="kpi"><span>Réservations à venir</span><b>7</b><em>3 en attente</em></div>
+      <div class="kpi"><span>Commandes en attente</span><b>5</b><em style="color:var(--jaune);">À traiter</em></div>
+    </div>
+
+    <div class="panel">
+      <h4 style="margin-bottom:16px;">Commandes récentes</h4>
+      <table>
+        <thead><tr><th>Commande</th><th>Client</th><th>Total</th><th>Mode</th><th>Statut</th></tr></thead>
+        <tbody>
+          <tr><td>#LZ-1042</td><td>Awa Diop</td><td>7 500 F</td><td>Livraison</td><td><span class="status prep">En préparation</span></td></tr>
+          <tr><td>#LZ-1041</td><td>Moussa Fall</td><td>4 000 F</td><td>Retrait</td><td><span class="status done">Livrée</span></td></tr>
+          <tr><td>#LZ-1040</td><td>Fatou Ndiaye</td><td>12 000 F</td><td>Livraison</td><td><span class="status new">Nouvelle</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h4 style="margin-bottom:16px;">Réservations à venir</h4>
+      <table>
+        <thead><tr><th>Date</th><th>Client</th><th>Personnes</th><th>Statut</th></tr></thead>
+        <tbody>
+          <tr><td>02/08 · 20h00</td><td>Ibrahima Ndao</td><td>4</td><td><span class="status new">En attente</span></td></tr>
+          <tr><td>03/08 · 13h00</td><td>Bineta Sow</td><td>2</td><td><span class="status done">Confirmée</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="font-size:.76rem; color:var(--creme-muted);">
+      Cette page est une maquette statique destinée à visualiser l'interface cible. La version fonctionnelle nécessite : authentification serveur (voir README §"Sécurité administrateur"), base de données, API protégée et gestion des rôles.
+    </p>
+  </main>
+</div>
+</body>
+</html>

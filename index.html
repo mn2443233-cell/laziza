@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LA ZIZA — Restaurant & Fast-Food à Dakar | Commande, Livraison, Réservation</title>
+<meta name="description" content="LA ZIZA, restaurant fast-food à Dakar : burgers, pizzas, chawarma, tacos et plats sénégalais. Commandez en ligne, réservez une table ou faites-vous livrer. Appelez le 77 888 98 58.">
+<meta name="keywords" content="restaurant Dakar, LA ZIZA, restaurant Sénégal, fast food Dakar, livraison Dakar, chawarma Dakar, pizza Dakar, tacos Dakar">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.laziza.sn/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:title" content="LA ZIZA — Restaurant & Expérience Culinaire">
+<meta property="og:description" content="Le goût qui rassemble, l'expérience qui reste. Commandez, réservez ou faites-vous livrer par LA ZIZA, à Dakar.">
+<meta property="og:image" content="assets/menu-board-web.jpg">
+<meta property="og:locale" content="fr_SN">
+<meta property="og:site_name" content="LA ZIZA">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/favicon-192.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "LA ZIZA",
+  "image": "assets/menu-board-web.jpg",
+  "servesCuisine": ["Fast Food", "Sénégalaise", "Pizza", "Grillades"],
+  "priceRange": "700 FCFA - 6000 FCFA",
+  "telephone": "+221778889858",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dakar",
+    "addressCountry": "SN"
+  },
+  "servesCuisine": "Fast food, sénégalaise, pizza, grillades",
+  "acceptsReservations": "True",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "09:00", "closes": "00:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "09:00", "closes": "02:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "00:00" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="demo-banner">Site de démonstration LA ZIZA — contenu et back-office à finaliser, voir <a href="README.md">README.md</a></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container">
+    <a href="#accueil" class="brand">
+      <img src="assets/logo-web.jpg" alt="Logo LA ZIZA">
+      <div class="brand-name">LA ZIZA<span>Fast Food & Grillades</span></div>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#menu">Commander</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+        <li><a href="#evenements">Événements</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#videos">Vidéos</a></li>
+        <li><a href="#promotions">Promotions</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="#menu" class="btn btn-primary btn-sm nav-order-btn">Commander maintenant</a>
+      <button class="cart-toggle js-cart-open" aria-label="Voir le panier">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="count js-cart-count">0</span>
+      </button>
+      <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section id="accueil" class="hero">
+  <div class="hero-media">
+    <video autoplay muted loop playsinline poster="assets/counter-web.jpg">
+      <source src="assets/video1.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="container hero-content">
+    <div class="hero-kicker">Restaurant · Fast Food · Dakar</div>
+    <h1>LA <em>ZIZA</em></h1>
+    <p class="hero-tagline">« Le goût qui rassemble, l'expérience qui reste. » Burgers grillés, pizzas généreuses, chawarma, tacos et plats sénégalais faits maison — sur place, à emporter ou livrés chez vous.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-gold">Découvrir notre menu</a>
+      <a href="#menu" class="btn btn-primary">Commander</a>
+      <a href="#reservation" class="btn btn-outline">Réserver une table</a>
+    </div>
+    <div class="hero-meta">
+      <div><b class="js-phone">77 888 98 58</b><span>Appeler / WhatsApp</span></div>
+      <div><b>09h – 00h</b><span>Ouvert tous les jours</span></div>
+      <div><b>Dakar</b><span>Livraison &amp; retrait</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee">
+    <span><i class="fa-solid fa-fire"></i> BURGERS GRILLÉS</span>
+    <span><i class="fa-solid fa-pizza-slice"></i> PIZZAS MAISON</span>
+    <span><i class="fa-solid fa-drumstick-bite"></i> POULET ENTIER MARINÉ</span>
+    <span><i class="fa-solid fa-utensils"></i> TACOS MIX</span>
+    <span><i class="fa-solid fa-bowl-rice"></i> PLATS SÉNÉGALAIS</span>
+    <span><i class="fa-brands fa-whatsapp"></i> COMMANDE SUR WHATSAPP</span>
+    <span><i class="fa-solid fa-fire"></i> BURGERS GRILLÉS</span>
+    <span><i class="fa-solid fa-pizza-slice"></i> PIZZAS MAISON</span>
+    <span><i class="fa-solid fa-drumstick-bite"></i> POULET ENTIER MARINÉ</span>
+    <span><i class="fa-solid fa-utensils"></i> TACOS MIX</span>
+    <span><i class="fa-solid fa-bowl-rice"></i> PLATS SÉNÉGALAIS</span>
+    <span><i class="fa-brands fa-whatsapp"></i> COMMANDE SUR WHATSAPP</span>
+  </div>
+</div>
+
+<!-- ================= PRÉSENTATION RAPIDE ================= -->
+<section class="pad">
+  <div class="container intro-grid">
+    <div class="intro-figure">
+      <img src="assets/counter-web.jpg" alt="Comptoir du restaurant LA ZIZA">
+      <div class="float-card">
+        <div class="stamp">100%<br>MAISON</div>
+        <div><b style="font-family:var(--font-display); display:block;">Fait minute</b><span style="color:var(--creme-muted); font-size:.82rem;">Grillé, pressé et préparé à la commande.</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow">Bienvenue chez nous</div>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">Un comptoir chaleureux, une cuisine généreuse</h2>
+      <p style="color:var(--creme-muted); margin-top:16px; font-size:1.02rem;">
+        Chez LA ZIZA, on aime les choses simples et bien faites : de la viande bien grillée, des pâtes à pizza travaillées maison, des jus pressés le jour même et des plats sénégalais qui rappellent la maison. Sur place dans une ambiance conviviale, à emporter, ou livrés directement chez vous.
+      </p>
+      <div class="stat-strip">
+        <div><b>30+</b><span>Plats au menu</span></div>
+        <div><b>7j/7</b><span>Ouvert toute la semaine</span></div>
+        <div><b>&lt; 45min</b><span>Livraison moyenne*</span></div>
+        <div><b>4.8★</b><span>Satisfaction client*</span></div>
+      </div>
+      <p style="font-size:.72rem; color:var(--creme-muted); margin-top:10px;">*Chiffres indicatifs — à remplacer par vos statistiques réelles depuis le back-office.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<section id="menu" class="pad" style="background:var(--noir-2); border-block:1px solid var(--ligne);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Notre carte</div>
+      <h2>Composez votre commande</h2>
+      <p>Ajoutez vos plats au panier, choisissez livraison ou retrait, puis confirmez en un clic — la commande part directement vers notre WhatsApp.</p>
+    </div>
+
+    <div class="menu-toolbar">
+      <div class="tabs" id="menuTabs"></div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass" style="color:var(--creme-muted);"></i>
+          <input type="search" id="menuSearch" placeholder="Rechercher un plat…">
+        </div>
+        <select class="sort-select" id="menuSort">
+          <option value="default">Trier</option>
+          <option value="price-asc">Prix croissant</option>
+          <option value="price-desc">Prix décroissant</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="dish-grid" id="dishGrid"></div>
+
+    <div style="text-align:center; margin-top:40px;">
+      <a href="assets/menu-board-web.jpg" target="_blank" class="btn btn-outline">
+        <i class="fa-solid fa-image"></i> Voir la carte complète en photo
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROMOTIONS ================= -->
+<section id="promotions" class="pad">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Offres du moment</div>
+      <h2>Nos promotions</h2>
+      <p>Les offres ci-dessous sont des exemples de démonstration — à activer et personnaliser depuis le back-office.</p>
+    </div>
+    <div class="promo-grid">
+      <div class="promo-card hot">
+        <span class="promo-tag">OFFRE LIMITÉE</span>
+        <div>
+          <h4>Menu Duo Tacos</h4>
+          <p>2 tacos mix + 2 jus pressés au prix de 2 tacos + 1 jus offert. Valable du jeudi au samedi.</p>
+        </div>
+        <a href="#" class="btn btn-primary btn-sm">J'en profite</a>
+      </div>
+      <div class="promo-card">
+        <span class="promo-tag" style="background:var(--jaune); color:#241a06;">NOUVEAU</span>
+        <div>
+          <h4>Happy Hour Jus Frais</h4>
+          <p>-10% sur tous les jus pressés maison, tous les jours de 16h à 18h.</p>
+        </div>
+        <a href="#" class="btn btn-gold btn-sm">Voir les jus</a>
+      </div>
+      <div class="promo-card">
+        <span class="promo-tag" style="background:var(--succes); color:#0c2b16;">-10%</span>
+        <div>
+          <h4>Menu Famille Week-end</h4>
+          <p>1 poulet entier + 2 pizzas + boissons : -10% le samedi et dimanche midi.</p>
+        </div>
+        <a href="#" class="btn btn-outline btn-sm">Découvrir</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= À PROPOS ================= -->
+<section id="apropos" class="pad" style="background:var(--noir-2); border-block:1px solid var(--ligne);">
+  <div class="container about-grid">
+    <div class="about-photos">
+      <img src="assets/team-neon-web.jpg" alt="L'équipe LA ZIZA devant l'enseigne du restaurant">
+      <img src="assets/service-web.jpg" alt="Service en salle chez LA ZIZA">
+      <img src="assets/counter-web.jpg" alt="Comptoir et préparation des jus chez LA ZIZA">
+    </div>
+    <div>
+      <div class="eyebrow">Notre histoire</div>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">À propos de LA ZIZA</h2>
+      <p style="color:var(--creme-muted); margin-top:16px;">
+        LA ZIZA est né d'une envie simple : offrir à Dakar un fast-food généreux qui ne sacrifie rien à la qualité. Autour d'une équipe passionnée, le restaurant a construit sa réputation sur des grillades justes, une pâte à pizza travaillée sur place et des classiques sénégalais préparés avec le même soin qu'à la maison.
+      </p>
+      <div class="value-list">
+        <div class="value-item">
+          <div class="ico"><i class="fa-solid fa-bullseye"></i></div>
+          <div><h5>Notre mission</h5><p>Servir une cuisine généreuse et accessible, préparée minute, dans un cadre chaleureux et rapide.</p></div>
+        </div>
+        <div class="value-item">
+          <div class="ico"><i class="fa-solid fa-heart"></i></div>
+          <div><h5>Nos valeurs</h5><p>Fraîcheur des produits, régularité du goût, propreté irréprochable et accueil sincère.</p></div>
+        </div>
+        <div class="value-item">
+          <div class="ico"><i class="fa-solid fa-people-group"></i></div>
+          <div><h5>Notre équipe</h5><p>Une équipe de cuisine et de salle formée aux standards LA ZIZA, présente sur chaque service.</p></div>
+        </div>
+        <div class="value-item">
+          <div class="ico"><i class="fa-solid fa-handshake"></i></div>
+          <div><h5>Notre engagement</h5><p>Vous servir vite, bien, et vous donner envie de revenir — c'est notre seule vraie promesse.</p></div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="item">
+          <div class="year">Étape 1</div>
+          <h5>Ouverture du comptoir LA ZIZA</h5>
+          <p>Lancement du restaurant avec une carte fast-food et les premiers classiques sénégalais.</p>
+        </div>
+        <div class="item">
+          <div class="year">Étape 2</div>
+          <h5>Élargissement de la carte</h5>
+          <p>Arrivée des pizzas, tacos et chawarma, et développement de la commande à emporter.</p>
+        </div>
+        <div class="item">
+          <div class="year">Étape 3</div>
+          <h5>Commande &amp; réservation en ligne</h5>
+          <p>Mise en place du site LA ZIZA pour commander, réserver et suivre les nouveautés facilement.</p>
+        </div>
+      </div>
+      <p style="font-size:.72rem; color:var(--creme-muted); margin-top:14px;">Contenu de démonstration — à remplacer par l'histoire réelle et les dates de LA ZIZA.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="pad">
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow">Ce que nous proposons</div>
+      <h2>Nos services</h2>
+      <p>Au-delà du restaurant, LA ZIZA vous accompagne pour vos moments en groupe et vos événements.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-utensils"></i></div>
+        <h5>Restaurant sur place</h5>
+        <p>Un cadre convivial pour déjeuner, dîner ou passer un moment entre amis.</p>
+        <a href="#reservation">Réserver une table →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-motorcycle"></i></div>
+        <h5>Livraison</h5>
+        <p>Livraison rapide sur nos zones desservies à Dakar, commande simple par WhatsApp.</p>
+        <a href="#livraison">Voir les zones →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-bowl-food"></i></div>
+        <h5>Traiteur</h5>
+        <p>Plateaux et menus pour vos réunions, bureaux ou petites réceptions.</p>
+        <a class="js-wa-generic" href="#" target="_blank" rel="noopener">Demander un devis →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-champagne-glasses"></i></div>
+        <h5>Événements privés</h5>
+        <p>Anniversaires, cérémonies et événements professionnels organisés avec notre équipe.</p>
+        <a href="#evenements">Voir nos événements →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-store"></i></div>
+        <h5>Vente à emporter</h5>
+        <p>Commandez à l'avance et récupérez votre plat sans attendre au comptoir.</p>
+        <a href="#menu">Commander →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-champagne-glasses"></i></div>
+        <h5>Réservation de salle</h5>
+        <p>Un espace pouvant accueillir vos groupes pour une occasion particulière.</p>
+        <a href="#reservation">Nous consulter →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-cake-candles"></i></div>
+        <h5>Anniversaires</h5>
+        <p>Formules groupe et attentions spéciales pour les anniversaires célébrés chez nous.</p>
+        <a class="js-wa-reserve" href="#" target="_blank" rel="noopener">Organiser →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico"><i class="fa-solid fa-briefcase"></i></div>
+        <h5>Événements professionnels</h5>
+        <p>Formules adaptées pour vos déjeuners d'équipe et rencontres professionnelles.</p>
+        <a class="js-wa-generic" href="#" target="_blank" rel="noopener">Nous contacter →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ÉVÉNEMENTS ================= -->
+<section id="evenements" class="pad" style="background:var(--noir-2); border-block:1px solid var(--ligne);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Agenda</div>
+      <h2>Nos événements</h2>
+      <p>Soirées, animations et moments spéciaux chez LA ZIZA. Exemples de démonstration à personnaliser depuis le back-office.</p>
+    </div>
+    <div class="event-grid">
+      <div class="event-card">
+        <div class="event-media">
+          <img src="assets/team-neon-web.jpg" alt="Soirée de fête chez LA ZIZA">
+          <div class="event-date"><b>24</b><span>Déc</span></div>
+        </div>
+        <div class="event-body">
+          <h4>Soirée de fête LA ZIZA</h4>
+          <p>Ambiance festive, décoration spéciale et menu de saison au restaurant.</p>
+          <div class="event-info">
+            <span><i class="fa-regular fa-clock"></i> 19h00</span>
+            <span><i class="fa-solid fa-location-dot"></i> Sur place</span>
+          </div>
+          <a class="btn btn-primary btn-sm js-wa-reserve" href="#" target="_blank" rel="noopener">Réserver ma place</a>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-media">
+          <img src="assets/service-web.jpg" alt="Dîner en groupe chez LA ZIZA">
+          <div class="event-date"><b>14</b><span>Fév</span></div>
+        </div>
+        <div class="event-body">
+          <h4>Dîner en tête-à-tête</h4>
+          <p>Menu spécial en duo, cadre intime et service dédié pour la Saint-Valentin.</p>
+          <div class="event-info">
+            <span><i class="fa-regular fa-clock"></i> 20h00</span>
+            <span><i class="fa-solid fa-location-dot"></i> Salle principale</span>
+          </div>
+          <a class="btn btn-primary btn-sm js-wa-reserve" href="#" target="_blank" rel="noopener">Réserver ma place</a>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-media">
+          <img src="assets/counter-web.jpg" alt="Anniversaire fêté chez LA ZIZA">
+          <div class="event-date"><b>—</b><span>Sur demande</span></div>
+        </div>
+        <div class="event-body">
+          <h4>Organisez votre anniversaire</h4>
+          <p>Réservez notre espace pour une célébration privée, formules sur mesure.</p>
+          <div class="event-info">
+            <span><i class="fa-solid fa-users"></i> Jusqu'à 30 pers.</span>
+          </div>
+          <a class="btn btn-primary btn-sm js-wa-generic" href="#" target="_blank" rel="noopener">Demander un devis</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERIE ================= -->
+<section id="galerie" class="pad">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">En images</div>
+      <h2>Galerie photo</h2>
+      <p>Cliquez sur une photo pour l'agrandir.</p>
+    </div>
+    <div class="gallery-filters" id="galleryFilters"></div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Image précédente"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Image suivante"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<!-- ================= VIDÉOS ================= -->
+<section id="videos" class="pad" style="background:var(--noir-2); border-block:1px solid var(--ligne);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">En mouvement</div>
+      <h2>Vidéos LA ZIZA</h2>
+      <p>Ambiance, préparation des plats et coulisses du restaurant.</p>
+    </div>
+    <div class="video-grid">
+      <div class="video-card">
+        <video controls preload="metadata" poster="assets/counter-web.jpg">
+          <source src="assets/video1.mp4" type="video/mp4">
+        </video>
+        <div class="video-cap"><h5>Ambiance au comptoir</h5><span class="platform">LA ZIZA</span></div>
+      </div>
+      <div class="video-card">
+        <video controls preload="metadata" poster="assets/service-web.jpg">
+          <source src="assets/video2.mp4" type="video/mp4">
+        </video>
+        <div class="video-cap"><h5>Service en salle</h5><span class="platform">LA ZIZA</span></div>
+      </div>
+      <div class="video-card" style="display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:30px; aspect-ratio:9/16; max-height:480px;">
+        <i class="fa-brands fa-youtube" style="font-size:2.2rem; color:var(--creme-muted);"></i>
+        <p style="color:var(--creme-muted); font-size:.85rem; margin-top:14px;">Emplacement pour vos vidéos YouTube, TikTok ou Instagram — lien ajoutable depuis le back-office.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AVIS CLIENTS ================= -->
+<section id="avis" class="pad">
+  <div class="container review-layout">
+    <div>
+      <div class="section-head">
+        <div class="eyebrow">La parole aux clients</div>
+        <h2>Ce que nos clients disent</h2>
+      </div>
+      <div class="review-grid" id="reviewGrid"></div>
+    </div>
+    <div class="review-form">
+      <h4 style="margin-bottom:16px;">Laisser un avis</h4>
+      <form id="reviewForm">
+        <div class="star-picker" id="starPicker">
+          <span data-v="1" class="active">★</span><span data-v="2" class="active">★</span><span data-v="3" class="active">★</span><span data-v="4" class="active">★</span><span data-v="5" class="active">★</span>
+        </div>
+        <div class="field full" style="margin-bottom:14px;">
+          <label for="revName">Votre nom</label>
+          <input id="revName" name="revName" required placeholder="Ex. Awa Diop">
+        </div>
+        <div class="field full" style="margin-bottom:16px;">
+          <label for="revText">Votre commentaire</label>
+          <textarea id="revText" name="revText" required placeholder="Partagez votre expérience chez LA ZIZA…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Envoyer mon avis</button>
+        <p class="form-note">Votre avis sera relu par notre équipe avant publication sur le site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RÉSERVATION ================= -->
+<section id="reservation" class="pad" style="background:var(--noir-2); border-block:1px solid var(--ligne);">
+  <div class="container two-col">
+    <div>
+      <div class="eyebrow">Table pour vous</div>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">Réserver une table</h2>
+      <p style="color:var(--creme-muted); margin-top:12px;">Remplissez le formulaire ou écrivez-nous directement sur WhatsApp — nous confirmons votre réservation rapidement.</p>
+      <form id="reservationForm" style="margin-top:26px;">
+        <div class="form-grid">
+          <div class="field"><label for="resDate">Date</label><input type="date" id="resDate" name="resDate" required></div>
+          <div class="field"><label for="resTime">Heure</label><input type="time" id="resTime" name="resTime" required></div>
+          <div class="field"><label for="resGuests">Nombre de personnes</label><input type="number" id="resGuests" name="resGuests" min="1" max="30" value="2" required></div>
+          <div class="field"><label for="resPhone">Téléphone</label><input type="tel" id="resPhone" name="resPhone" required placeholder="77 000 00 00"></div>
+          <div class="field"><label for="resName">Nom complet</label><input type="text" id="resName" name="resName" required placeholder="Votre nom"></div>
+          <div class="field"><label for="resEmail">Email (optionnel)</label><input type="email" id="resEmail" name="resEmail" placeholder="vous@email.com"></div>
+          <div class="field full"><label for="resNote">Message particulier</label><textarea id="resNote" name="resNote" placeholder="Occasion spéciale, allergies, préférence de table…"></textarea></div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top:18px;">Confirmer la réservation</button>
+      </form>
+    </div>
+    <div class="info-card">
+      <h4>Infos pratiques</h4>
+      <ul class="info-list">
+        <li><span>Horaires</span><b>09h00 – 00h00</b></li>
+        <li><span>Vendredi &amp; Samedi</span><b>09h00 – 02h00</b></li>
+        <li><span>Capacité groupe</span><b>Jusqu'à 30 pers.</b></li>
+        <li><span>Délai de confirmation</span><b>Sous 1h en journée</b></li>
+      </ul>
+      <a href="#" class="btn btn-whatsapp btn-block js-wa-reserve" target="_blank" rel="noopener" style="margin-top:20px;">
+        <i class="fa-brands fa-whatsapp"></i> Réserver sur WhatsApp
+      </a>
+      <p class="form-note">L'équipe LA ZIZA peut accepter, modifier ou refuser une réservation selon les disponibilités — vous recevez la confirmation par téléphone ou WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIVRAISON ================= -->
+<section id="livraison" class="pad">
+  <div class="container two-col">
+    <div class="info-card">
+      <h4>Zones de livraison</h4>
+      <p style="color:var(--creme-muted); font-size:.88rem;">Nous livrons actuellement sur les quartiers suivants (zones de démonstration à ajuster depuis le back-office) :</p>
+      <div id="deliveryZones" style="margin-top:14px;"></div>
+      <ul class="info-list" style="margin-top:22px;">
+        <li><span>Frais de livraison</span><b>1 000 FCFA</b></li>
+        <li><span>Commande minimum</span><b>3 000 FCFA</b></li>
+        <li><span>Horaires de livraison</span><b>09h00 – 23h00</b></li>
+        <li><span>Délai moyen</span><b>30 – 45 min</b></li>
+      </ul>
+    </div>
+    <div>
+      <div class="eyebrow">Livré chez vous</div>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">Livraison LA ZIZA</h2>
+      <p style="color:var(--creme-muted); margin-top:12px;">
+        Composez votre panier dans la section Menu, choisissez « Livraison » lors de la commande, indiquez votre adresse et votre quartier : votre commande part directement sur notre WhatsApp pour confirmation.
+      </p>
+      <div style="display:flex; gap:14px; margin-top:26px; flex-wrap:wrap;">
+        <a href="#menu" class="btn btn-primary">Commander une livraison</a>
+        <a href="#" class="btn btn-whatsapp js-wa-order" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Commander sur WhatsApp</a>
+      </div>
+
+      <div class="pay-grid">
+        <div class="pay-card">
+          <div class="pay-logo wave">Wave</div>
+          <div>
+            <h5>Paiement Wave</h5>
+            <p>Numéro à renseigner par l'administrateur</p>
+            <span class="num">Numéro Wave : à configurer</span>
+          </div>
+        </div>
+        <div class="pay-card">
+          <div class="pay-logo om">OM</div>
+          <div>
+            <h5>Orange Money</h5>
+            <p>Numéro à renseigner par l'administrateur</p>
+            <span class="num">Numéro OM : à configurer</span>
+          </div>
+        </div>
+      </div>
+      <p class="form-note">Paiement également possible en espèces à la livraison ou au comptoir. Les logos officiels Wave / Orange Money devront être fournis par LA ZIZA pour remplacer ces emplacements.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="pad" style="background:var(--noir-2); border-block:1px solid var(--ligne);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Restons en contact</div>
+      <h2>Contactez LA ZIZA</h2>
+      <p>Une question, une suggestion, une demande particulière ? Écrivez-nous.</p>
+    </div>
+
+    <div class="contact-quick">
+      <a href="#" class="js-tel-link">
+        <div class="ico"><i class="fa-solid fa-phone"></i></div>
+        <div><b>Appeler LAZIZA</b><span class="js-phone-intl">+221 77 888 98 58</span></div>
+      </a>
+      <a href="#" class="js-wa-generic" target="_blank" rel="noopener">
+        <div class="ico" style="background:rgba(37,211,102,.14); color:#25D366;"><i class="fa-brands fa-whatsapp"></i></div>
+        <div><b>WhatsApp</b><span class="js-phone">77 888 98 58</span></div>
+      </a>
+      <a href="mailto:contact@laziza.sn">
+        <div class="ico"><i class="fa-solid fa-envelope"></i></div>
+        <div><b>Email</b><span>contact@laziza.sn</span></div>
+      </a>
+    </div>
+
+    <div class="two-col" style="margin-top:50px;">
+      <form id="contactForm">
+        <div class="form-grid">
+          <div class="field"><label for="cName">Nom</label><input type="text" id="cName" name="cName" required></div>
+          <div class="field"><label for="cPhone">Téléphone</label><input type="tel" id="cPhone" name="cPhone"></div>
+          <div class="field"><label for="cEmail">Email</label><input type="email" id="cEmail" name="cEmail"></div>
+          <div class="field"><label for="cSubject">Sujet</label>
+            <select id="cSubject" name="cSubject">
+              <option>Question générale</option>
+              <option>Commande</option>
+              <option>Réservation</option>
+              <option>Traiteur / Événement</option>
+              <option>Réclamation</option>
+            </select>
+          </div>
+          <div class="field full"><label for="cMessage">Message</label><textarea id="cMessage" name="cMessage" required></textarea></div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="margin-top:16px;">Envoyer le message</button>
+        <div class="form-success" id="contactSuccess"><i class="fa-solid fa-circle-check"></i> Message prêt à être envoyé sur WhatsApp — merci !</div>
+      </form>
+
+      <div>
+        <div class="map-wrap">
+          <iframe src="https://www.google.com/maps?q=Dakar,Senegal&output=embed" loading="lazy" title="Localisation LA ZIZA sur Google Maps"></iframe>
+        </div>
+        <div class="info-card" style="margin-top:20px;">
+          <h4>Horaires d'ouverture</h4>
+          <ul class="info-list">
+            <li><span>Lundi – Jeudi</span><b>09h00 – 00h00</b></li>
+            <li><span>Vendredi – Samedi</span><b>09h00 – 02h00</b></li>
+            <li><span>Dimanche</span><b>10h00 – 00h00</b></li>
+          </ul>
+          <p class="form-note">Épingle Google Maps à mettre à jour avec l'adresse exacte du restaurant depuis le back-office.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/logo-web.jpg" alt="Logo LA ZIZA">
+          <div class="brand-name">LA ZIZA</div>
+        </div>
+        <p style="color:var(--creme-muted); font-size:.86rem; max-width:280px;">Restaurant fast-food à Dakar : burgers, pizzas, chawarma, tacos et plats sénégalais, à savourer sur place, à emporter ou livrés.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="js-wa-generic" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h6>Navigation</h6>
+        <div class="footer-links">
+          <a href="#accueil">Accueil</a>
+          <a href="#apropos">À propos</a>
+          <a href="#menu">Menu</a>
+          <a href="#menu">Commande</a>
+          <a href="#reservation">Réservation</a>
+          <a href="#evenements">Événements</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h6>Contact</h6>
+        <div class="footer-links">
+          <a href="#" class="js-tel-link"><i class="fa-solid fa-phone"></i> <span class="js-phone-intl">+221 77 888 98 58</span></a>
+          <a href="#" class="js-wa-generic" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+          <a href="mailto:contact@laziza.sn"><i class="fa-solid fa-envelope"></i> contact@laziza.sn</a>
+          <a href="#contact"><i class="fa-solid fa-location-dot"></i> Dakar, Sénégal</a>
+        </div>
+      </div>
+      <div>
+        <h6>Horaires</h6>
+        <div class="footer-links">
+          <span>Lun – Jeu : 09h – 00h</span>
+          <span>Ven – Sam : 09h – 02h</span>
+          <span>Dimanche : 10h – 00h</span>
+        </div>
+        <h6 style="margin-top:24px;">Paiements</h6>
+        <div class="footer-pay">
+          <span>Wave</span><span>Orange Money</span><span>Espèces</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> LA ZIZA — Tous droits réservés.</span>
+      <div class="legal-links">
+        <a href="#">Politique de confidentialité</a>
+        <a href="#">Conditions générales</a>
+        <a href="#">Politique de livraison</a>
+        <a href="#">Politique d'annulation</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING ACTIONS ================= -->
+<a href="#" class="wa-float js-wa-generic" target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp">
+  <i class="fa-brands fa-whatsapp" style="font-size:1.6rem;"></i>
+</a>
+
+<nav class="mobile-nav" aria-label="Navigation mobile">
+  <a href="#accueil"><i class="fa-solid fa-house"></i>Accueil</a>
+  <a href="#menu"><i class="fa-solid fa-utensils"></i>Menu</a>
+  <a href="#" class="js-cart-open"><i class="fa-solid fa-bag-shopping"></i>Panier<span class="mn-count js-cart-count">0</span></a>
+  <a href="#" class="js-wa-generic" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+  <a href="#reservation"><i class="fa-solid fa-calendar-check"></i>Réserver</a>
+</nav>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Panier">
+  <div class="cart-head">
+    <h3>Mon panier</h3>
+    <button class="cart-close" id="cartCloseBtn" aria-label="Fermer le panier"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <form class="cart-foot" id="checkoutForm">
+    <div class="order-mode">
+      <label><input type="radio" name="orderMode" value="retrait" checked><span>🏠 Retrait sur place</span></label>
+      <label><input type="radio" name="orderMode" value="livraison"><span>🛵 Livraison</span></label>
+    </div>
+
+    <div class="field full" data-address-field style="display:none;">
+      <label for="custAddress">Adresse de livraison</label>
+      <input type="text" id="custAddress" name="custAddress" placeholder="Adresse, quartier, repère…">
+    </div>
+
+    <div class="form-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="field"><label for="custName">Nom</label><input type="text" id="custName" name="custName" required></div>
+      <div class="field"><label for="custPhone">Téléphone</label><input type="tel" id="custPhone" name="custPhone" required></div>
+    </div>
+    <div class="field full"><label for="custNote">Remarque (optionnel)</label><textarea id="custNote" name="custNote" placeholder="Sans oignons, bien cuit, etc."></textarea></div>
+    <div class="field full">
+      <label for="payMethod">Moyen de paiement</label>
+      <select id="payMethod" name="payMethod">
+        <option>Espèces à la livraison</option>
+        <option>Wave</option>
+        <option>Orange Money</option>
+        <option>Espèces au comptoir</option>
+      </select>
+    </div>
+
+    <div class="cart-summary-row"><span>Sous-total</span><span id="cartSubtotal">0 FCFA</span></div>
+    <div class="cart-summary-row"><span>Frais de livraison</span><span id="cartFee">—</span></div>
+    <div class="cart-summary-row total"><span>Total</span><span id="cartTotal">0 FCFA</span></div>
+
+    <button type="submit" class="btn btn-primary btn-block" id="checkoutBtn" disabled>
+      <i class="fa-brands fa-whatsapp"></i> Confirmer via WhatsApp
+    </button>
+  </form>
+</aside>
+
+<!-- ================= MODALS ================= -->
+<div class="modal-overlay" id="orderConfirmModal">
+  <div class="modal-card">
+    <div class="ico-success"><i class="fa-solid fa-check" style="font-size:1.6rem;"></i></div>
+    <h4>Commande envoyée !</h4>
+    <p>Votre commande a été transmise à LA ZIZA sur WhatsApp. Notre équipe la confirme sous peu.</p>
+    <button class="btn btn-primary btn-block" onclick="closeModal('orderConfirmModal')">Continuer mes achats</button>
+  </div>
+</div>
+<div class="modal-overlay" id="reservationConfirmModal">
+  <div class="modal-card">
+    <div class="ico-success"><i class="fa-solid fa-calendar-check" style="font-size:1.6rem;"></i></div>
+    <h4>Réservation envoyée !</h4>
+    <p>Votre demande de réservation a été transmise sur WhatsApp. LA ZIZA vous confirmera rapidement votre table.</p>
+    <button class="btn btn-primary btn-block" onclick="closeModal('reservationConfirmModal')">Fermer</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();
+document.querySelectorAll('input[name="orderMode"]').forEach(r=>{
+  r.addEventListener("change",()=>{
+    const isDelivery = document.querySelector('input[name="orderMode"]:checked').value === "livraison";
+    document.querySelector('[data-address-field]').style.display = isDelivery ? "flex" : "none";
+  });
+});
+</script>
+<script src="app.js"></script>
+</body>
+</html>

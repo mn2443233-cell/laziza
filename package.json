@@ -1,0 +1,12 @@
+{
+  "name": "laziza-restaurant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LA ZIZA — Restaurant & Expérience Culinaire — site vitrine, commande et réservation",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "start": "npx serve ."
+  },
+  "author": "LA ZIZA",
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /secure-admin-preview.html
+
+Sitemap: https://www.laziza.sn/sitemap.xml
